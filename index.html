@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VTOP - VIT Bhopal Campus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- VIEW 1: LANDING PAGE -->
+  <div id="view-landing" class="view active">
+    <!-- Header -->
+    <header class="vtop-header-simple">
+      <div class="header-logo-container">
+        <span class="logo-vit">VIT</span>
+        <span class="logo-campus">(Bhopal Campus)</span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="landing-main">
+      <div class="landing-hero">
+        <h1 class="hero-title">VTOP translates to "VIT on TOP"</h1>
+        <p class="hero-desc">
+          A digital initiative by the institute facilitating Faculty, Staff, Students, Parents and Alumni to access and process Academics, Research, Supporting services at one common platform.
+        </p>
+      </div>
+
+      <!-- Categories Grid -->
+      <div class="categories-grid">
+        <!-- Student -->
+        <div class="category-card" id="card-student">
+          <div class="card-inner">
+            <div class="card-icon-container">
+              <!-- Student Icon -->
+              <svg class="category-svg" viewBox="0 0 100 100" width="80" height="80">
+                <!-- Group of students/graduates -->
+                <circle cx="50" cy="30" r="14" fill="#a0aec0" />
+                <path d="M25 68c0-10 12-14 25-14s25 4 25 14v5H25v-5z" fill="#718096" />
+                
+                <circle cx="28" cy="40" r="10" fill="#cbd5e0" />
+                <path d="M12 68c0-8 8-11 16-11 2 0 4 .3 6 .8V64h-1v9H12v-5z" fill="#a0aec0" />
+                
+                <circle cx="72" cy="40" r="10" fill="#cbd5e0" />
+                <path d="M88 68c-0-8-8-11-16-11-2 0-4 .3-6 .8V64h1v9h21v-5z" fill="#a0aec0" />
+                
+                <!-- Graduation cap on center student -->
+                <path d="M50 8l18 8-18 8-18-8 18-8z" fill="#4a5568" />
+                <path d="M38 18.5v8c0 3 5 5.5 12 5.5s12-2.5 12-5.5v-8" fill="#4a5568" opacity="0.9" />
+                <path d="M68 16v12" stroke="#2d3748" stroke-width="2" fill="none" />
+                <circle cx="68" cy="28" r="3" fill="#dd6b20" />
+              </svg>
+            </div>
+            <div class="card-details">
+              <span class="card-title text-student">Student</span>
+              <button class="btn-login-gate btn-student" id="gate-student-btn" aria-label="Student Login">
+                <svg class="gate-icon" viewBox="0 0 24 24" width="18" height="18">
+                  <path d="M10 21v-2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4V3h6v18h-6zm4-7l4-4-4-4v3H9v2h5v3z" fill="currentColor"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Employee -->
+        <div class="category-card" id="card-employee">
+          <div class="card-inner">
+            <div class="card-icon-container">
+              <!-- Employee Icon -->
+              <svg class="category-svg" viewBox="0 0 100 100" width="80" height="80">
+                <circle cx="50" cy="30" r="13" fill="#feb2b2" />
+                <path d="M27 68c0-10 11-13 23-13s23 3 23 13v6H27v-6z" fill="#fc8181" />
+                
+                <circle cx="28" cy="42" r="9" fill="#fecaca" />
+                <path d="M12 70c0-8 8-10 16-10 2 0 4 .3 6 .8v6.2h-22v-3z" fill="#feb2b2" />
+                
+                <circle cx="72" cy="42" r="9" fill="#fecaca" />
+                <path d="M88 70c0-8-8-10-16-10-2 0-4 .3-6 .8v6.2h22v-3z" fill="#feb2b2" />
+                <!-- Tie for center staff -->
+                <path d="M50 43l-3 8h6l-3-8z" fill="#e53e3e" />
+              </svg>
+            </div>
+            <div class="card-details">
+              <span class="card-title text-employee">Employee</span>
+              <button class="btn-login-gate btn-employee" aria-label="Employee Login">
+                <svg class="gate-icon" viewBox="0 0 24 24" width="18" height="18">
+                  <path d="M10 21v-2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4V3h6v18h-6zm4-7l4-4-4-4v3H9v2h5v3z" fill="currentColor"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Parent -->
+        <div class="category-card" id="card-parent">
+          <div class="card-inner">
+            <div class="card-icon-container">
+              <!-- Parent Icon -->
+              <svg class="category-svg" viewBox="0 0 100 100" width="80" height="80">
+                <path d="M50 78c-12-8-22-20-22-30 0-8 6-14 14-14 4.5 0 7.5 2 8 3.5 1-1.5 4-3.5 8-3.5 8 0 14 6 14 14 0 10-10 22-22 30z" fill="#fca5a5" opacity="0.4" />
+                <circle cx="40" cy="38" r="11" fill="#9ae6b4" />
+                <path d="M22 69c0-8 9-11 18-11s18 3 18 11v5H22v-5z" fill="#48bb78" />
+                <circle cx="60" cy="38" r="11" fill="#bbeeaa" />
+                <path d="M42 69c0-8 9-11 18-11s18 3 18 11v5H42v-5z" fill="#68d391" />
+                <circle cx="50" cy="52" r="8" fill="#fef08a" />
+                <path d="M38 73c0-6 6-8 12-8s12 2 12 8v2H38v-2z" fill="#facc15" />
+              </svg>
+            </div>
+            <div class="card-details">
+              <span class="card-title text-parent">Parent</span>
+              <button class="btn-login-gate btn-parent" aria-label="Parent Login">
+                <svg class="gate-icon" viewBox="0 0 24 24" width="18" height="18">
+                  <path d="M10 21v-2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4V3h6v18h-6zm4-7l4-4-4-4v3H9v2h5v3z" fill="currentColor"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alumni -->
+        <div class="category-card" id="card-alumni">
+          <div class="card-inner">
+            <div class="card-icon-container">
+              <!-- Alumni Icon -->
+              <svg class="category-svg" viewBox="0 0 100 100" width="80" height="80">
+                <circle cx="50" cy="32" r="12" fill="#9decf9" />
+                <path d="M29 65c0-8 10-11 21-11s21 3 21 11v6H29v-6z" fill="#0bc5ea" />
+                <rect x="25" y="25" width="50" height="40" rx="3" fill="none" stroke="#a0aec0" stroke-width="2" />
+                <circle cx="25" cy="25" r="4" fill="#a0aec0" />
+                <circle cx="75" cy="25" r="4" fill="#a0aec0" />
+                <circle cx="25" cy="65" r="4" fill="#a0aec0" />
+                <circle cx="75" cy="65" r="4" fill="#a0aec0" />
+                <line x1="25" y1="25" x2="75" y2="65" stroke="#cbd5e0" stroke-width="1.5" />
+                <line x1="75" y1="25" x2="25" y2="65" stroke="#cbd5e0" stroke-width="1.5" />
+                <!-- Cap on top -->
+                <path d="M50 14l12 5-12 5-12-5 12-5z" fill="#1a365d" />
+                <path d="M42 20v4c0 1.5 3.5 2.5 8 2.5s8-1 8-2.5v-4" fill="#1a365d" />
+              </svg>
+            </div>
+            <div class="card-details">
+              <span class="card-title text-alumni">Alumni</span>
+              <button class="btn-login-gate btn-alumni" aria-label="Alumni Login">
+                <svg class="gate-icon" viewBox="0 0 24 24" width="18" height="18">
+                  <path d="M10 21v-2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4V3h6v18h-6zm4-7l4-4-4-4v3H9v2h5v3z" fill="currentColor"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Spotlight Section -->
+      <div class="spotlight-container">
+        <div class="spotlight-card">
+          <div class="spotlight-header">
+            <span class="spotlight-title">Spotlight</span>
+            <a href="#" class="spotlight-more">More ...</a>
+          </div>
+          <div class="spotlight-body">
+            <div class="spotlight-item">
+              <span class="flash-icon">⚡</span>
+              <p class="spotlight-text">
+                THE FIRST UNIVERSITY IN INDIA TO INTRODUCE CALTECH (COLLABORATIVE AND ACTIVE LEARNING THROUGH TECHNOLOGY)
+              </p>
+            </div>
+            <div class="spotlight-item">
+              <span class="flash-icon">⚡</span>
+              <p class="spotlight-text">
+                THE FIRST PRIVATE UNIVERSITY IN INDIA TO HAVE 100% DOCTORAL FACULTY
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="vtop-footer">
+      <p>Copyright © 2026 Software Development Cell, VIT, Bhopal-466 114.</p>
+    </footer>
+  </div>
+
+  <!-- VIEW 2: LOGIN PAGE -->
+  <div id="view-login" class="view">
+    <!-- Header -->
+    <header class="vtop-header-simple">
+      <div class="header-logo-container">
+        <span class="logo-vit">VIT</span>
+        <span class="logo-campus">(Bhopal Campus)</span>
+      </div>
+    </header>
+
+    <!-- Login Container -->
+    <div class="login-wrapper">
+      <div class="login-box">
+        <div class="login-box-top-border"></div>
+        <h2 class="login-box-title">VTOP Login</h2>
+        
+        <form id="login-form" class="login-form">
+          <!-- Username -->
+          <div class="input-group">
+            <input type="text" id="login-username" placeholder="Username" required value="24BET10001">
+            <span class="input-icon">
+              <!-- User Icon -->
+              <svg viewBox="0 0 24 24" width="18" height="18">
+                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" fill="#0076c0"/>
+              </svg>
+            </span>
+          </div>
+
+          <!-- Password -->
+          <div class="input-group">
+            <input type="password" id="login-password" placeholder="Password" required value="password">
+            <span class="input-icon password-toggle" id="toggle-pwd">
+              <!-- Eye Icon -->
+              <svg viewBox="0 0 24 24" width="18" height="18" id="eye-icon">
+                <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="#e53e3e"/>
+              </svg>
+            </span>
+          </div>
+
+          <!-- CAPTCHA Container -->
+          <div class="captcha-container">
+            <div class="captcha-box-display">
+              <canvas id="captcha-canvas" width="180" height="50"></canvas>
+              <button type="button" class="btn-refresh-captcha" id="refresh-captcha-btn" aria-label="Refresh Captcha">
+                <svg viewBox="0 0 24 24" width="16" height="16">
+                  <path d="M17.65 6.35A7.958 7.958 0 0 0 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0 1 12 18c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="white"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- CAPTCHA Input -->
+          <div class="input-group">
+            <input type="text" id="login-captcha-input" placeholder="Enter CAPTCHA shown above" required autocomplete="off">
+          </div>
+
+          <!-- Error message display -->
+          <div id="login-error-msg" class="login-error-alert hidden"></div>
+
+          <!-- Submit -->
+          <div class="form-submit-container">
+            <button type="submit" class="btn-submit-login">Submit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Links underneath Login Card -->
+      <div class="login-links-container">
+        <div class="left-links">
+          <a href="#" class="login-link">Forgot Password</a>
+          <a href="#" class="login-link">Forgot Loginid</a>
+        </div>
+        <div class="right-links">
+          <a href="#" class="login-link text-right go-home-link">Go to Home Page</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="vtop-footer">
+      <p>Copyright © 2026 Software Development Cell, VIT, Bhopal-466 114.</p>
+    </footer>
+  </div>
+
+  <!-- VIEW 3: STUDENT DASHBOARD (ACADEMICS - COURSE REGISTRATION) -->
+  <div id="view-dashboard-academics" class="view dashboard-view">
+    <!-- Rich Header -->
+    <header class="vtop-header-rich">
+      <div class="header-left">
+        <button class="hamburger-menu-btn" aria-label="Toggle Sidebar">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <span class="rich-logo-vit">VIT</span>
+        <span class="rich-logo-campus">(Bhopal Campus)</span>
+        
+        <div class="header-utility-icons">
+          <!-- Home Icon -->
+          <button class="utility-icon-btn go-home-link" aria-label="Home">
+            <svg viewBox="0 0 24 24" width="16" height="16">
+              <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" fill="white"/>
+            </svg>
+          </button>
+          <!-- Print Icon -->
+          <button class="utility-icon-btn" aria-label="Print">
+            <svg viewBox="0 0 24 24" width="16" height="16">
+              <path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z" fill="white"/>
+            </svg>
+          </button>
+          <!-- Star Icon -->
+          <button class="utility-icon-btn" aria-label="Favorites">
+            <svg viewBox="0 0 24 24" width="16" height="16">
+              <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" fill="white"/>
+            </svg>
+          </button>
+          <!-- Quick Links Dropdown -->
+          <div class="quick-links-dropdown">
+            <button class="quick-links-btn">
+              Quick Links <span class="arrow-down">▼</span>
+            </button>
+            <div class="quick-links-content">
+              <a href="#">Apply Leave</a>
+              <a href="#">Digital Library</a>
+              <a href="#">Feedback Portal</a>
+              <a href="#">Time Table</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <!-- Session countdown -->
+        <span class="session-timer-text">Session Time : <span class="session-time-value">18m 48s</span></span>
+        
+        <!-- User Badge -->
+        <div class="user-badge-container">
+          <div class="user-badge-trigger" id="user-badge-menu-trigger">
+            <img src="student_avatar.jpg" alt="Student Avatar" class="user-avatar-circle">
+            <span class="user-name-id">24BET10001 (STUDENT)</span>
+            <span class="arrow-down white-arrow">▼</span>
+          </div>
+          <!-- Profile dropdown menu -->
+          <div class="user-dropdown-menu" id="user-menu-dropdown">
+            <div class="dropdown-user-info">
+              <p class="dropdown-name">SHRIYASH SAHU</p>
+              <p class="dropdown-email">shriyash.24bet10001@vitbhopal.ac.in</p>
+            </div>
+            <hr>
+            <a href="#" class="menu-item-link view-profile-trigger">View Profile</a>
+            <a href="#" class="menu-item-link view-academics-trigger">Course Registration</a>
+            <hr>
+            <a href="#" class="menu-item-link btn-sign-out">Sign Out</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="dashboard-body">
+      <!-- Left Sidebar Navigation -->
+      <aside class="dashboard-sidebar">
+        <nav class="sidebar-nav">
+          <!-- Profile/User Info View Icon -->
+          <button class="sidebar-link-btn view-profile-trigger" aria-label="Profile">
+            <svg class="sidebar-svg" viewBox="0 0 24 24" width="24" height="24">
+              <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm6 12H6v-.7c0-2 4-3.1 6-3.1s6 1.1 6 3.1v.7z" fill="currentColor"/>
+            </svg>
+          </button>
+          
+          <!-- Academics/Course Registration - active by default in this view -->
+          <button class="sidebar-link-btn active view-academics-trigger" aria-label="Academics">
+            <svg class="sidebar-svg" viewBox="0 0 24 24" width="24" height="24">
+              <path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z" fill="currentColor"/>
+            </svg>
+          </button>
+          
+          <!-- Schedule/Calendar -->
+          <button class="sidebar-link-btn" aria-label="Schedule">
+            <svg class="sidebar-svg" viewBox="0 0 24 24" width="24" height="24">
+              <path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm-5-7h-2v-2h2v2zm4 0h-2v-2h2v2zm-4 4h-2v-2h2v2zm4 0h-2v-2h2v2z" fill="currentColor"/>
+            </svg>
+          </button>
+          
+          <!-- Hostel -->
+          <button class="sidebar-link-btn view-profile-trigger" aria-label="Hostel Info">
+            <svg class="sidebar-svg" viewBox="0 0 24 24" width="24" height="24">
+              <path d="M20 13V4c0-1.1-.9-2-2-2H6c-1.1 0-2 .9-2 2v9c-1.1 0-2 .9-2 2v4h1.5v-2h17v2H22v-4c0-1.1-.9-2-2-2zm-8-3H6V5h6v5zm8 0h-6V5h6v5z" fill="currentColor"/>
+            </svg>
+          </button>
+          
+          <!-- Feedback -->
+          <button class="sidebar-link-btn" aria-label="Feedback">
+            <svg class="sidebar-svg" viewBox="0 0 24 24" width="24" height="24">
+              <path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-7 12h-2v-2h2v2zm0-4h-2V6h2v4z" fill="currentColor"/>
+            </svg>
+          </button>
+
+          <!-- Settings -->
+          <button class="sidebar-link-btn" aria-label="Settings">
+            <svg class="sidebar-svg" viewBox="0 0 24 24" width="24" height="24">
+              <path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z" fill="currentColor"/>
+            </svg>
+          </button>
+          
+          <!-- Power / Log Out -->
+          <button class="sidebar-link-btn btn-sign-out" aria-label="Sign Out">
+            <svg class="sidebar-svg" viewBox="0 0 24 24" width="24" height="24">
+              <path d="M13 3h-2v10h2V3zm4.83 2.17l-1.42 1.42A6.92 6.92 0 0 1 19 12c0 3.87-3.13 7-7 7s-7-3.13-7-7c0-1.91.76-3.64 2-4.91L5.58 5.67A8.93 8.93 0 0 0 3 12c0 4.97 4.03 9 9 9s9-4.03 9-9a8.93 8.93 0 0 0-2.17-4.83z" fill="currentColor"/>
+            </svg>
+          </button>
+        </nav>
+      </aside>
+
+      <!-- Dashboard Main View -->
+      <main class="dashboard-content">
+        <div class="content-row">
+          <!-- Table Panel -->
+          <div class="table-panel">
+            <div class="panel-header">
+              <span class="panel-header-title">CURRENT SEMESTER COURSE REGISTRATION DETAILS</span>
+              <span class="panel-badge">FALLSEM2026-27</span>
+            </div>
+            <div class="panel-body table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Code - Course Name</th>
+                    <th>Type</th>
+                    <th>Attendance</th>
+                    <th>Remarks</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td>CET2001 - Foundations of Education Technology</td>
+                    <td>LT</td>
+                    <td class="text-right text-success">100.0</td>
+                    <td class="text-success">Excellent - Keep going</td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td>CET3012 - Gaming for Education</td>
+                    <td>LP</td>
+                    <td class="text-right text-success">100.0</td>
+                    <td class="text-success">Excellent - Keep going</td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td>CSE3005 - Computer Networks</td>
+                    <td>LTP</td>
+                    <td class="text-right text-success">100.0</td>
+                    <td class="text-success">Excellent - Keep going</td>
+                  </tr>
+                  <tr>
+                    <td>4</td>
+                    <td>CSE3015 - AWS Cloud Practitioner</td>
+                    <td>LTP</td>
+                    <td class="text-right text-success">100.0</td>
+                    <td class="text-success">Excellent - Keep going</td>
+                  </tr>
+                  <tr>
+                    <td>5</td>
+                    <td>DSN3099 - Engineering Project in Community Service</td>
+                    <td>PJ</td>
+                    <td class="text-right text-danger">0.0</td>
+                    <td class="text-danger">Critical - must improve</td>
+                  </tr>
+                  <tr>
+                    <td>6</td>
+                    <td>EEE1001 - Electric Circuits and Systems</td>
+                    <td>LTP</td>
+                    <td class="text-right text-success">100.0</td>
+                    <td class="text-success">Excellent - Keep going</td>
+                  </tr>
+                  <tr>
+                    <td>7</td>
+                    <td>MAT2002 - Discrete Mathematics and Graph Theory</td>
+                    <td>LT</td>
+                    <td class="text-right text-danger">67.0</td>
+                    <td class="text-danger">Critical - must improve</td>
+                  </tr>
+                  <tr>
+                    <td>8</td>
+                    <td>MAT2005 - Transform Techniques and Difference Equations</td>
+                    <td>LT</td>
+                    <td class="text-right text-blue">86.0</td>
+                    <td class="text-blue">Good</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Right Sidebar Panels -->
+          <div class="dashboard-right-panels">
+            <!-- Proctor Message -->
+            <div class="proctor-panel">
+              <div class="panel-header-mini">
+                <span>PROCTOR Message</span>
+              </div>
+              <div class="panel-body-mini-empty">
+                <div class="proctor-empty-state">
+                  <p class="empty-text">No new messages from Proctor.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- CGPA Status -->
+            <div class="cgpa-panel">
+              <div class="panel-header-mini">
+                <span>CGPA and CREDIT Status</span>
+              </div>
+              <div class="panel-body-mini">
+                <div class="cgpa-info-row">
+                  <span class="cgpa-label">Total Credits Required :</span>
+                  <span class="cgpa-val-box bg-light-blue">169</span>
+                </div>
+                <div class="cgpa-info-row">
+                  <span class="cgpa-label">Earned Credits :</span>
+                  <span class="cgpa-val-box bg-light-blue font-bold">87.0</span>
+                </div>
+                <div class="cgpa-info-row">
+                  <span class="cgpa-label">Current CGPA :</span>
+                  <span class="cgpa-val-box bg-deep-blue font-bold text-white">8.41</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Spotlight footer inside dashboard -->
+        <div class="dashboard-spotlight-footer">
+          <h3 class="dash-spotlight-title">SPOT-LIGHT</h3>
+          <div class="dash-spotlight-bar"></div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- VIEW 4: STUDENT DASHBOARD (PROFILE / HOSTEL INFORMATION) -->
+  <div id="view-dashboard-profile" class="view dashboard-view">
+    <!-- Rich Header -->
+    <header class="vtop-header-rich">
+      <div class="header-left">
+        <button class="hamburger-menu-btn" aria-label="Toggle Sidebar">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <span class="rich-logo-vit">VIT</span>
+        <span class="rich-logo-campus">(Bhopal Campus)</span>
+        
+        <div class="header-utility-icons">
+          <!-- Home Icon -->
+          <button class="utility-icon-btn go-home-link" aria-label="Home">
+            <svg viewBox="0 0 24 24" width="16" height="16">
+              <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" fill="white"/>
+            </svg>
+          </button>
+          <!-- Print Icon -->
+          <button class="utility-icon-btn" aria-label="Print">
+            <svg viewBox="0 0 24 24" width="16" height="16">
+              <path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z" fill="white"/>
+            </svg>
+          </button>
+          <!-- Star Icon -->
+          <button class="utility-icon-btn" aria-label="Favorites">
+            <svg viewBox="0 0 24 24" width="16" height="16">
+              <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" fill="white"/>
+            </svg>
+          </button>
+          <!-- Quick Links Dropdown -->
+          <div class="quick-links-dropdown">
+            <button class="quick-links-btn">
+              Quick Links <span class="arrow-down">▼</span>
+            </button>
+            <div class="quick-links-content">
+              <a href="#">Apply Leave</a>
+              <a href="#">Digital Library</a>
+              <a href="#">Feedback Portal</a>
+              <a href="#">Time Table</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <!-- Session countdown -->
+        <span class="session-timer-text">Session Time : <span class="session-time-value">19m 23s</span></span>
+        
+        <!-- User Badge -->
+        <div class="user-badge-container">
+          <div class="user-badge-trigger" id="user-badge-menu-trigger-profile">
+            <img src="student_avatar.jpg" alt="Student Avatar" class="user-avatar-circle">
+            <span class="user-name-id">24BET10001 (STUDENT)</span>
+            <span class="arrow-down white-arrow">▼</span>
+          </div>
+          <!-- Profile dropdown menu -->
+          <div class="user-dropdown-menu" id="user-menu-dropdown-profile">
+            <div class="dropdown-user-info">
+              <p class="dropdown-name">SHRIYASH SAHU</p>
+              <p class="dropdown-email">shriyash.24bet10001@vitbhopal.ac.in</p>
+            </div>
+            <hr>
+            <a href="#" class="menu-item-link view-profile-trigger">View Profile</a>
+            <a href="#" class="menu-item-link view-academics-trigger">Course Registration</a>
+            <hr>
+            <a href="#" class="menu-item-link btn-sign-out">Sign Out</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="dashboard-body">
+      <!-- Left Sidebar Navigation -->
+      <aside class="dashboard-sidebar">
+        <nav class="sidebar-nav">
+          <!-- Profile/User Info View Icon - active in this view -->
+          <button class="sidebar-link-btn active view-profile-trigger" aria-label="Profile">
+            <svg class="sidebar-svg" viewBox="0 0 24 24" width="24" height="24">
+              <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm6 12H6v-.7c0-2 4-3.1 6-3.1s6 1.1 6 3.1v.7z" fill="currentColor"/>
+            </svg>
+          </button>
+          
+          <!-- Academics/Course Registration -->
+          <button class="sidebar-link-btn view-academics-trigger" aria-label="Academics">
+            <svg class="sidebar-svg" viewBox="0 0 24 24" width="24" height="24">
+              <path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z" fill="currentColor"/>
+            </svg>
+          </button>
+          
+          <!-- Schedule/Calendar -->
+          <button class="sidebar-link-btn" aria-label="Schedule">
+            <svg class="sidebar-svg" viewBox="0 0 24 24" width="24" height="24">
+              <path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm-5-7h-2v-2h2v2zm4 0h-2v-2h2v2zm-4 4h-2v-2h2v2zm4 0h-2v-2h2v2z" fill="currentColor"/>
+            </svg>
+          </button>
+          
+          <!-- Hostel - active as we are in hostel info section -->
+          <button class="sidebar-link-btn active view-profile-trigger" aria-label="Hostel Info">
+            <svg class="sidebar-svg" viewBox="0 0 24 24" width="24" height="24">
+              <path d="M20 13V4c0-1.1-.9-2-2-2H6c-1.1 0-2 .9-2 2v9c-1.1 0-2 .9-2 2v4h1.5v-2h17v2H22v-4c0-1.1-.9-2-2-2zm-8-3H6V5h6v5zm8 0h-6V5h6v5z" fill="currentColor"/>
+            </svg>
+          </button>
+          
+          <!-- Feedback -->
+          <button class="sidebar-link-btn" aria-label="Feedback">
+            <svg class="sidebar-svg" viewBox="0 0 24 24" width="24" height="24">
+              <path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-7 12h-2v-2h2v2zm0-4h-2V6h2v4z" fill="currentColor"/>
+            </svg>
+          </button>
+
+          <!-- Settings -->
+          <button class="sidebar-link-btn" aria-label="Settings">
+            <svg class="sidebar-svg" viewBox="0 0 24 24" width="24" height="24">
+              <path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z" fill="currentColor"/>
+            </svg>
+          </button>
+          
+          <!-- Power / Log Out -->
+          <button class="sidebar-link-btn btn-sign-out" aria-label="Sign Out">
+            <svg class="sidebar-svg" viewBox="0 0 24 24" width="24" height="24">
+              <path d="M13 3h-2v10h2V3zm4.83 2.17l-1.42 1.42A6.92 6.92 0 0 1 19 12c0 3.87-3.13 7-7 7s-7-3.13-7-7c0-1.91.76-3.64 2-4.91L5.58 5.67A8.93 8.93 0 0 0 3 12c0 4.97 4.03 9 9 9s9-4.03 9-9a8.93 8.93 0 0 0-2.17-4.83z" fill="currentColor"/>
+            </svg>
+          </button>
+        </nav>
+      </aside>
+
+      <!-- Dashboard Main View -->
+      <main class="dashboard-content">
+        <!-- Student Identity Card Section -->
+        <div class="student-identity-card">
+          <div class="student-photo-wrapper">
+            <img src="student_avatar.jpg" alt="SHRIYASH SAHU" class="student-large-photo">
+            <div class="student-photo-name">SHRIYASH SAHU</div>
+          </div>
+          
+          <div class="student-details-grid">
+            <div class="student-detail-item">
+              <span class="detail-label">REGISTER NUMBER:</span>
+              <span class="detail-val text-red font-bold">24BET10001</span>
+            </div>
+            <div class="student-detail-item">
+              <span class="detail-label">VIT EMAIL:</span>
+              <span class="detail-val text-red">shriyash.24bet10001@vitbhopal.ac.in</span>
+            </div>
+            <div class="student-detail-item">
+              <span class="detail-label">PROGRAM & BRANCH:</span>
+              <span class="detail-val font-semibold">BTECH - Computer Science and Engineering (Education Technology)</span>
+            </div>
+            <div class="student-detail-item">
+              <span class="detail-label">SCHOOL NAME:</span>
+              <span class="detail-val">School of Computer Science and Engineering (SCOPE)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Accordions Container -->
+        <div class="accordions-container">
+          <!-- Accordion 1: Personal Information -->
+          <div class="accordion-item">
+            <button class="accordion-header" id="accordion-personal-btn">
+              <div class="accordion-header-left">
+                <span class="accordion-icon-box">
+                  <!-- ID Card/User icon in yellow -->
+                  <svg viewBox="0 0 24 24" width="20" height="20" class="svg-yellow">
+                    <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/>
+                  </svg>
+                </span>
+                <span class="accordion-title">PERSONAL INFORMATION</span>
+              </div>
+              <span class="accordion-chevron">▼</span>
+            </button>
+            <div class="accordion-body collapse" id="accordion-personal-body">
+              <div class="accordion-body-content">
+                <p>Personal profile records are locked. Contact administrative office for updates.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion 2: Educational Information -->
+          <div class="accordion-item">
+            <button class="accordion-header" id="accordion-educational-btn">
+              <div class="accordion-header-left">
+                <span class="accordion-icon-box">
+                  <!-- Graduation cap icon -->
+                  <svg viewBox="0 0 24 24" width="20" height="20" class="svg-yellow">
+                    <path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/>
+                  </svg>
+                </span>
+                <span class="accordion-title">EDUCATIONAL INFORMATION</span>
+              </div>
+              <span class="accordion-chevron">▼</span>
+            </button>
+            <div class="accordion-body collapse" id="accordion-educational-body">
+              <div class="accordion-body-content">
+                <p>Academic records and prior transcripts are archived in the university registration system.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion 3: Family Information -->
+          <div class="accordion-item">
+            <button class="accordion-header" id="accordion-family-btn">
+              <div class="accordion-header-left">
+                <span class="accordion-icon-box">
+                  <!-- Family Group icon -->
+                  <svg viewBox="0 0 24 24" width="20" height="20" class="svg-yellow">
+                    <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+                  </svg>
+                </span>
+                <span class="accordion-title">FAMILY INFORMATION</span>
+              </div>
+              <span class="accordion-chevron">▼</span>
+            </button>
+            <div class="accordion-body collapse" id="accordion-family-body">
+              <div class="accordion-body-content">
+                <p>Parent and guardian emergency contact directories are loaded.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion 4: Proctor Information -->
+          <div class="accordion-item">
+            <button class="accordion-header" id="accordion-proctor-btn">
+              <div class="accordion-header-left">
+                <span class="accordion-icon-box">
+                  <!-- Proctor icon -->
+                  <svg viewBox="0 0 24 24" width="20" height="20" class="svg-yellow">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                  </svg>
+                </span>
+                <span class="accordion-title">PROCTOR INFORMATION</span>
+              </div>
+              <span class="accordion-chevron">▼</span>
+            </button>
+            <div class="accordion-body collapse" id="accordion-proctor-body">
+              <div class="accordion-body-content">
+                <p>Proctor Name: Dr. Anurag Verma. Cabin: A-304. Email: anurag.verma@vitbhopal.ac.in</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion 5: Hostel Information (Open by default) -->
+          <div class="accordion-item">
+            <button class="accordion-header active" id="accordion-hostel-btn">
+              <div class="accordion-header-left">
+                <span class="accordion-icon-box">
+                  <!-- Home icon -->
+                  <svg viewBox="0 0 24 24" width="20" height="20" class="svg-yellow">
+                    <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+                  </svg>
+                </span>
+                <span class="accordion-title">HOSTEL INFORMATION</span>
+              </div>
+              <span class="accordion-chevron">▲</span>
+            </button>
+            
+            <div class="accordion-body" id="accordion-hostel-body">
+              <div class="accordion-body-content">
+                <table class="hostel-details-table">
+                  <tbody>
+                    <tr>
+                      <td class="cell-label">Application Number</td>
+                      <td class="cell-value font-mono">2024149398</td>
+                    </tr>
+                    <tr>
+                      <td class="cell-label">Register Number</td>
+                      <td class="cell-value font-mono">24BET10001</td>
+                    </tr>
+                    <tr>
+                      <td class="cell-label">Block Name</td>
+                      <td class="cell-value">MENS HOSTEL BLOCK-6 (BOYS HOSTEL - Block )</td>
+                    </tr>
+                    <tr>
+                      <td class="cell-label">Room No.</td>
+                      <td class="cell-value font-mono">A201</td>
+                    </tr>
+                    <tr>
+                      <td class="cell-label">Bed Type</td>
+                      <td class="cell-value">3- BED - NACPF</td>
+                    </tr>
+                    <tr>
+                      <td class="cell-label">Mess Information</td>
+                      <td class="cell-value cell-interactive" id="mess-info-cell">
+                        <div class="mess-display-container">
+                          <span id="mess-current-selection">JAIN - M/S JMB CATERERS</span>
+                          <span class="mess-dropdown-indicator">▼</span>
+                        </div>
+                        <!-- Styled selector dropdown -->
+                        <div class="mess-custom-dropdown hidden" id="mess-custom-dropdown-container">
+                          <div class="mess-dropdown-option" data-value="NON VEG - M/S SAFAL CATERERS">NON VEG - M/S SAFAL CATERERS</div>
+                          <div class="mess-dropdown-option selected" data-value="JAIN - M/S JMB CATERERS">JAIN - M/S JMB CATERERS</div>
+                          <div class="mess-dropdown-option" data-value="VEG - M/S MAYURI CATERERS">VEG - M/S MAYURI CATERERS</div>
+                          <div class="mess-dropdown-option" data-value="NON VEG - M/S MAYURI CATERERS">NON VEG - M/S MAYURI CATERERS</div>
+                          <div class="mess-dropdown-option" data-value="VEG - M/S ANCHOR CATERERS">VEG - M/S ANCHOR CATERERS</div>
+                        </div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
