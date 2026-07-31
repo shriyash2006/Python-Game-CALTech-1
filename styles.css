@@ -1029,7 +1029,7 @@ body {
   border-radius: 4px;
   background-color: var(--white);
   box-shadow: 0 2px 5px rgba(0,0,0,0.03);
-  overflow: hidden;
+  overflow: visible; /* Allow absolute dropdown elements to float outside */
 }
 
 .accordion-header {
@@ -1166,7 +1166,8 @@ body {
   border-radius: 4px;
   z-index: 120;
   margin-top: 4px;
-  overflow: hidden;
+  max-height: 180px; /* Limit height to prevent going off-screen */
+  overflow-y: auto;  /* Make scrollable when options exceed height */
 }
 
 .mess-dropdown-option {
